@@ -80,34 +80,29 @@
  
  ## Screenshots
  
- <details>
- <summary>View screenshots</summary>
- 
  ### Dashboard / Daily view
  
- ![Dashboard daily view](docs/screenshots/daily-view.png)
+ ![Dashboard daily view](./docs/screenshots/daily-view.png)
  
  ### Home / Categories
  
- ![Home categories](docs/screenshots/home-page-4.png)
+ ![Home categories](./docs/screenshots/home-page-4.png)
  
  ### Create a task
  
- ![Task creation modal](docs/screenshots/task-creation-center.png)
+ ![Task creation modal](./docs/screenshots/task-creation-center.png)
  
  ### Profile
  
- ![Profile view](docs/screenshots/profile-view.png)
+ ![Profile view](./docs/screenshots/profile-view.png)
  
  ### Community / Leaderboard
  
- ![Community leaderboard](docs/screenshots/leaderboard-center.png)
+ ![Community leaderboard](./docs/screenshots/leaderboard-center.png)
  
  ### Stats
  
- ![Stats](docs/screenshots/stat-center.png)
- 
- </details>
+ ![Stats](./docs/screenshots/stat-center.png)
  
  ## Deployment
  
